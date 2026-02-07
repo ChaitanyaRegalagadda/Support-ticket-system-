@@ -17,7 +17,6 @@ A full-stack support ticket management system built with:
 - Node.js
 - Express
 - MongoDB
-- Axios
 - Tailwind CSS
 
 ## How to Run Locally
