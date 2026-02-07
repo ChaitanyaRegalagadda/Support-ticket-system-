@@ -1,4 +1,4 @@
-# 🎫 Support Ticket System
+#  Support Ticket System
 
 A full-stack **Support Ticket Management System** built using the **MERN Stack**  
 (MongoDB, Express, React, Node.js).
@@ -7,7 +7,7 @@ This project helps users create, manage, and track support tickets efficiently w
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 The Support Ticket System allows teams or organizations to handle customer/internal support requests in a structured way.
 
@@ -21,20 +21,20 @@ Users can:
 
 ---
 
-## ✨ Features
+##  Features
 
-✅ Create new support tickets  
-✅ View all submitted tickets  
-✅ Update ticket status:
+ Create new support tickets  
+ View all submitted tickets  
+ Update ticket status:
 
 - `OPEN`
 - `IN_PROGRESS`
 - `RESOLVED`
 
-✅ Add internal comments for collaboration  
-✅ Backend API with MongoDB integration  
-✅ Real-time UI updates after backend changes  
-✅ Responsive design with Tailwind CSS  
+ Add internal comments for collaboration  
+ Backend API with MongoDB integration  
+ Real-time UI updates after backend changes  
+ Responsive design with Tailwind CSS  
 
 ---
 
@@ -57,5 +57,4 @@ Users can:
 
 ---
 
-## 📂 Project Structure
 
